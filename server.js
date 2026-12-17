@@ -16,6 +16,7 @@ const defaultStore = {
   settings: {
     brandName: "Ihsan's Shop",
     theme: 'gold',
+    audioUrl: '/audio/background.mp3',
     eyebrow: 'Made with intention · shipped with care',
     heroTitle: 'Useful things, made by Ihsan.',
     heroText: 'A small collection of thoughtful goods for everyday life. Browse the first release below and check back as new pieces arrive.',
@@ -273,7 +274,7 @@ async function handleApi(req, res, url) {
   if (req.method === 'PUT' && url.pathname === '/api/admin/store') {
     try {
       const body = await readBody(req);
-      const allowed = ['brandName', 'theme', 'eyebrow', 'heroTitle', 'heroText', 'heroButtonLabel', 'heroArtBackText', 'heroArtLabel', 'heroArtTitle', 'heroArtNote', 'navShop', 'navStory', 'navContact', 'announcement', 'phone', 'hours', 'accentColor', 'shopEyebrow', 'shopTitle', 'shopNote', 'aboutTitle', 'aboutText', 'storyEyebrow', 'storyLink', 'storyPosterText', 'contactEyebrow', 'contactTitle', 'contactText', 'bagLabel', 'cartEyebrow', 'cartTitle', 'emptyCartText', 'cartTotalLabel', 'checkoutButtonLabel', 'cartNote', 'checkoutEyebrow', 'checkoutTitle', 'checkoutText', 'checkoutSummaryTitle', 'checkoutEditLabel', 'checkoutNote', 'checkoutBackLabel', 'checkoutFooterAdminLabel', 'footerShopLabel', 'footerStoryLabel', 'footerAdminLabel', 'footerNote'];
+      const allowed = ['brandName', 'theme', 'audioUrl', 'eyebrow', 'heroTitle', 'heroText', 'heroButtonLabel', 'heroArtBackText', 'heroArtLabel', 'heroArtTitle', 'heroArtNote', 'navShop', 'navStory', 'navContact', 'announcement', 'phone', 'hours', 'accentColor', 'shopEyebrow', 'shopTitle', 'shopNote', 'aboutTitle', 'aboutText', 'storyEyebrow', 'storyLink', 'storyPosterText', 'contactEyebrow', 'contactTitle', 'contactText', 'bagLabel', 'cartEyebrow', 'cartTitle', 'emptyCartText', 'cartTotalLabel', 'checkoutButtonLabel', 'cartNote', 'checkoutEyebrow', 'checkoutTitle', 'checkoutText', 'checkoutSummaryTitle', 'checkoutEditLabel', 'checkoutNote', 'checkoutBackLabel', 'checkoutFooterAdminLabel', 'footerShopLabel', 'footerStoryLabel', 'footerAdminLabel', 'footerNote'];
       for (const key of allowed) {
         if (body[key] !== undefined) store.settings[key] = String(body[key]).trim().slice(0, 500);
       }

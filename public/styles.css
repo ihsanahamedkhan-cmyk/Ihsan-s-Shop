@@ -2,6 +2,14 @@
 
 :root { --ink: #1d2521; --muted: #6d756e; --paper: #f7f4ed; --cream: #eee8db; --line: #d9d5cb; --accent: #d96c4f; --dark: #1d2521; --white: #fffdf8; --serif: 'Playfair Display', Georgia, serif; --sans: 'DM Sans', Arial, sans-serif; --mono: 'DM Mono', monospace; }
 html[data-theme='gold'] { --ink: #3b2e1d; --muted: #806f58; --paper: #fffefa; --cream: #f5eddc; --line: #e3d5b8; --accent: #b58b35; --dark: #3b2e1d; --white: #fffefa; }
+html[data-theme='spring'] { --ink: #24382d; --muted: #68806d; --paper: #fbfff8; --cream: #e4f0df; --line: #c9dec4; --accent: #78a85c; --dark: #24382d; --white: #fbfff8; }
+html[data-theme='summer'] { --ink: #173d50; --muted: #5d7c88; --paper: #f8fdff; --cream: #dff2f5; --line: #b9dce3; --accent: #e58a37; --dark: #173d50; --white: #f8fdff; }
+html[data-theme='autumn'], html[data-theme='thanksgiving'] { --ink: #432a20; --muted: #89685a; --paper: #fffaf1; --cream: #f1dfc6; --line: #dfc2a1; --accent: #bd6337; --dark: #432a20; --white: #fffaf1; }
+html[data-theme='winter'], html[data-theme='christmas'], html[data-theme='newyear'] { --ink: #1d3043; --muted: #64788b; --paper: #f7fbff; --cream: #e0ebf4; --line: #c1d2e0; --accent: #4779a8; --dark: #1d3043; --white: #f7fbff; }
+html[data-theme='valentine'] { --ink: #542b3b; --muted: #996b7e; --paper: #fff8fb; --cream: #f6dfe9; --line: #e7bfce; --accent: #d25578; --dark: #542b3b; --white: #fff8fb; }
+html[data-theme='easter'] { --ink: #40355a; --muted: #81749a; --paper: #fcfaff; --cream: #eee5f7; --line: #d9c9eb; --accent: #a277c5; --dark: #40355a; --white: #fcfaff; }
+html[data-theme='july4'] { --ink: #233b63; --muted: #687c9d; --paper: #fffafa; --cream: #f2e1e1; --line: #dfc5c5; --accent: #c44646; --dark: #233b63; --white: #fffafa; }
+html[data-theme='halloween'] { --ink: #281d32; --muted: #76657d; --paper: #fffaf2; --cream: #f0dfc7; --line: #ddc4a0; --accent: #d56b27; --dark: #281d32; --white: #fffaf2; }
 html[data-mode='dark'] { --ink: #f4efe3; --muted: #b8ad9b; --paper: #171614; --cream: #25211b; --line: #4c4336; --dark: #f4efe3; --white: #211e19; }
 html[data-mode='dark'][data-theme='gold'] { --accent: #d4aa52; }
 * { box-sizing: border-box; }

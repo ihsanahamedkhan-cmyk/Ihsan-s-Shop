@@ -40,6 +40,10 @@ async function loadShop() {
 
 function applySettings() {
   const s = state.settings;
+  if (s.audioUrl && music.querySelector('source').src !== new URL(s.audioUrl, window.location.href).href) {
+    music.querySelector('source').src = s.audioUrl;
+    music.load();
+  }
   document.documentElement.dataset.theme = s.theme || 'gold';
   document.documentElement.dataset.mode = localStorage.getItem('ihsan_shop_mode') || 'light';
   document.documentElement.style.setProperty('--accent', s.accentColor || '#d96c4f');
