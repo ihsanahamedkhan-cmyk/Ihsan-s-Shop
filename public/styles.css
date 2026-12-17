@@ -17,6 +17,23 @@ html[data-mode='dark'][data-theme='gold'] { --accent: #d4aa52; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); }
+body:before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .55; background-image: radial-gradient(var(--accent) 1px, transparent 1px); background-size: 42px 42px; opacity: .08; }
+html[data-theme='spring'] body { background: linear-gradient(135deg, #fbfff8 0%, #f2faee 48%, #fff8fb 100%); }
+html[data-theme='summer'] body { background: linear-gradient(135deg, #f8fdff 0%, #e8f8fa 50%, #fff8ed 100%); }
+html[data-theme='autumn'] body { background: linear-gradient(135deg, #fffaf1 0%, #f8ead7 52%, #fff4e7 100%); }
+html[data-theme='winter'] body, html[data-theme='christmas'] body { background: linear-gradient(135deg, #f7fbff 0%, #e7f1fa 50%, #ffffff 100%); }
+html[data-theme='valentine'] body { background: linear-gradient(135deg, #fff8fb 0%, #fbe5ee 50%, #fff4f6 100%); }
+html[data-theme='easter'] body { background: linear-gradient(135deg, #fcfaff 0%, #f4edff 48%, #fffbed 100%); }
+html[data-theme='july4'] body { background: repeating-linear-gradient(135deg, #fffafa 0 45px, #f8e4e5 45px 90px); }
+html[data-theme='halloween'] body { background: linear-gradient(135deg, #211d25 0%, #332438 48%, #4b281d 100%); }
+html[data-theme='halloween'] body:before { opacity: .18; background-image: radial-gradient(#e87522 2px, transparent 2px); background-size: 34px 34px; }
+html[data-theme='christmas'] body:before, html[data-theme='winter'] body:before { opacity: .45; background-image: radial-gradient(#fff 2px, transparent 2px), radial-gradient(#b9d7ea 1px, transparent 1px); background-size: 38px 38px, 23px 23px; animation: snowfall 14s linear infinite; }
+html[data-theme='newyear'] body:before { opacity: .25; background-image: radial-gradient(#d4aa52 2px, transparent 2px); background-size: 31px 31px; }
+html[data-theme='christmas'] .announcement, html[data-theme='christmas'] .site-footer { background: #25452e; }
+html[data-theme='halloween'] .announcement, html[data-theme='halloween'] .site-footer { background: #211d25; color: #fff1dc; }
+html[data-theme='halloween'] .art-card-front { box-shadow: 18px 22px 0 #d56b27; }
+html[data-theme='july4'] .announcement { background: #233b63; }
+@keyframes snowfall { from { background-position: 0 -40px, 12px -23px; } to { background-position: 0 500px, 12px 477px; } }
 a { color: inherit; text-decoration: none; }
 button, input, textarea { color: inherit; font: inherit; }
 button { cursor: pointer; }
