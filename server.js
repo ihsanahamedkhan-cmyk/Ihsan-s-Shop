@@ -276,7 +276,7 @@ async function handleApi(req, res, url) {
       const body = await readBody(req);
       const allowed = ['brandName', 'theme', 'audioUrl', 'eyebrow', 'heroTitle', 'heroText', 'heroButtonLabel', 'heroArtBackText', 'heroArtLabel', 'heroArtTitle', 'heroArtNote', 'navShop', 'navStory', 'navContact', 'announcement', 'phone', 'hours', 'accentColor', 'shopEyebrow', 'shopTitle', 'shopNote', 'aboutTitle', 'aboutText', 'storyEyebrow', 'storyLink', 'storyPosterText', 'contactEyebrow', 'contactTitle', 'contactText', 'bagLabel', 'cartEyebrow', 'cartTitle', 'emptyCartText', 'cartTotalLabel', 'checkoutButtonLabel', 'cartNote', 'checkoutEyebrow', 'checkoutTitle', 'checkoutText', 'checkoutSummaryTitle', 'checkoutEditLabel', 'checkoutNote', 'checkoutBackLabel', 'checkoutFooterAdminLabel', 'footerShopLabel', 'footerStoryLabel', 'footerAdminLabel', 'footerNote'];
       for (const key of allowed) {
-        if (body[key] !== undefined) store.settings[key] = String(body[key]).trim().slice(0, 500);
+        if (body[key] !== undefined) store.settings[key] = String(body[key]).trim().slice(0, key === 'audioUrl' ? 7_000_000 : 500);
       }
       for (const key of ['heroImage', 'storyImage']) {
         if (body[key] !== undefined) store.settings[key] = cleanImage(body[key]);
